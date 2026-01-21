@@ -70,19 +70,19 @@ export const skills = [
 				image:
 					"https://github.com/ankit705yadav/portfolio-updated/assets/90278910/56ba3bf7-88c9-46ed-8d82-966984c4eaaf",
 			},
-			// {
-			// 	name: "Postgresql",
-			// 	image: "https://www.postgresql.org/media/img/about/press/elephant.png",
-			// },
+			{
+				name: "Postgresql",
+				image: "https://www.postgresql.org/media/img/about/press/elephant.png",
+			},
 			{
 				name: "MongoDB",
 				image:
 					"https://github.com/ankit705yadav/portfolio-updated/assets/90278910/96df3f59-68bf-4953-bc42-6ec3f3864169",
 			},
-			// {
-			// 	name: "Firebase",
-			// 	image: "https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg",
-			// },
+			{
+				name: "Firebase",
+				image: "https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg",
+			},
 		],
 	},
 	{
@@ -116,7 +116,7 @@ export const skills = [
 			{
 				name: "Git",
 				image:
-					"https://camo.githubusercontent.com/fbfcb9e3dc648adc93bef37c718db16c52f617ad055a26de6dc3c21865c3321d/68747470733a2f2f7777772e766563746f726c6f676f2e7a6f6e652f6c6f676f732f6769742d73636d2f6769742d73636d2d69636f6e2e737667",
+					"https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg",
 			},
 			{
 				name: "GitHub",
@@ -137,7 +137,7 @@ export const skills = [
 			{
 				name: "Postman",
 				image:
-					"https://camo.githubusercontent.com/93b32389bf746009ca2370de7fe06c3b5146f4c99d99df65994f9ced0ba41685/68747470733a2f2f7777772e766563746f726c6f676f2e7a6f6e652f6c6f676f732f676574706f73746d616e2f676574706f73746d616e2d69636f6e2e737667",
+					"https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg",
 			},
 		],
 	},
@@ -146,6 +146,26 @@ export const skills = [
 export const experiences = [
 	{
 		id: 0,
+		img: "https://raw.githubusercontent.com/laxmansharma12/assets/main/portfolio/Logo.svg",
+		role: "FullStack Developer & React Native Developer",
+		// company: "Flipr Inovations Pvt. Ltd.",
+		date: "Jun 10, 2024 - Present",
+		desc: "Working as a FullStack Developer and React Native Developer (mobile app developer), building scalable web and mobile applications with modern technologies.",
+		skills: [
+			"React",
+			"React Native",
+			"Node",
+			"Express",
+			"MongoDB",
+			"PostgreSQL",
+			"JavaScript",
+			"TypeScript",
+			"Mobile Development",
+		],
+		// doc: "https://",
+	},
+	{
+		id: 1,
 		img: "https://github.com/laxmansharma12/assets/blob/main/portfolio/freelance-logo.png?raw=true",
 		role: "FullStack Web Application Freelancer",
 		// company: "Flipr Inovations Pvt. Ltd.",

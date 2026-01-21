@@ -52,8 +52,8 @@ const Experience = () => {
 	return (
 		<Container id="experience">
 			<Wrapper>
-				<Title>Experience</Title>
-				<Desc>Here are some of my projects</Desc>
+				<Title>Work Experience</Title>
+				<Desc>Here are some of my professional experiences</Desc>
 				<Timeline>
 					{experiences.map((experience, index) => (
 						<TimelineContent sx={{ py: "12px", px: 2 }}>
