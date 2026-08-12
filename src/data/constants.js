@@ -33,12 +33,17 @@ export const skills = [
 			{
 				name: "CSS",
 				image:
-					"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1452px-CSS3_logo_and_wordmark.svg.png",
+					"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+			},
+			{
+				name: "Sass",
+				image:
+					"https://www.vectorlogo.zone/logos/sass-lang/sass-lang-icon.svg",
 			},
 			{
 				name: "JavaScript",
 				image:
-					"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/800px-JavaScript-logo.png",
+					"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
 			},
 			{
 				name: "Bootstrap",
@@ -79,14 +84,39 @@ export const skills = [
 					"https://github.com/ankit705yadav/portfolio-updated/assets/90278910/96df3f59-68bf-4953-bc42-6ec3f3864169",
 			},
 			{
+				name: "Python",
+				image:
+					"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+			},
+		],
+	},
+	{
+		title: "Cloud",
+		skills: [
+			{
+				name: "AWS",
+				image:
+					"https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg",
+			},
+			{
+				name: "Google Cloud",
+				image:
+					"https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg",
+			},
+			{
 				name: "Firebase",
 				image: "https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg",
 			},
 		],
 	},
 	{
-		title: "Android",
+		title: "Mobile",
 		skills: [
+			{
+				name: "React Native",
+				image:
+					"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+			},
 			{
 				name: "Java",
 				image:
@@ -131,12 +161,21 @@ export const skills = [
 			{
 				name: "VS Code",
 				image:
-					"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png?20210804221519",
+					"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg",
 			},
 			{
 				name: "Postman",
 				image:
 					"https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg",
+			},
+			{
+				name: "Wails",
+				image: "https://github.com/wailsapp.png",
+			},
+			{
+				name: "SEO",
+				image:
+					"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPlNFTzwvdGl0bGU+PGNpcmNsZSBjeD0iMTAuNSIgY3k9IjEwLjUiIHI9IjcuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmUxYWRiIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTYgMTZsNiA2IiBzdHJva2U9IiNiZTFhZGIiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI3IiB5PSIxMSIgd2lkdGg9IjIiIGhlaWdodD0iNCIgZmlsbD0iI2JlMWFkYiIvPjxyZWN0IHg9IjkuNSIgeT0iOSIgd2lkdGg9IjIiIGhlaWdodD0iNiIgZmlsbD0iI2JlMWFkYiIvPjxyZWN0IHg9IjEyIiB5PSI2LjUiIHdpZHRoPSIyIiBoZWlnaHQ9IjguNSIgZmlsbD0iI2JlMWFkYiIvPjwvc3ZnPg==",
 			},
 		],
 	},
