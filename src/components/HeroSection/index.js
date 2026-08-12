@@ -82,14 +82,13 @@ const Title = styled.div`
 	font-weight: 700;
 	font-size: 50px;
 	color: ${({ theme }) => theme.text_primary};
-	line-height: 68px;
+	line-height: 1.25;
 	@media (max-width: 960px) {
 		text-align: center;
 	}
 
 	@media (max-width: 640px) {
 		font-size: 40px;
-		line-height: 48px;
 		margin-bottom: 8px;
 	}
 `;
@@ -101,20 +100,19 @@ const TextLoop = styled.div`
 	display: flex;
 	gap: 12px;
 	color: ${({ theme }) => theme.text_primary};
-	line-height: 68px;
+	line-height: 1.5;
+	margin-top: 8px;
 	@media (max-width: 960px) {
 		text-align: center;
 	}
 	@media (max-width: 640px) {
 		font-size: 22px;
-		line-height: 48px;
 		margin-bottom: 16px;
 	}
 `;
 
 const Span = styled.span`
 	color: ${({ theme }) => theme.primary};
-	cursor: pointer;
 `;
 
 //--------------title animation style END---------------------------------
@@ -122,8 +120,9 @@ const Span = styled.span`
 // sub-title styles
 const SubTitle = styled.div`
 	font-size: 20px;
-	line-height: 32px;
+	line-height: 1.6;
 	margin-bottom: 42px;
+	max-width: 620px;
 	color: ${({ theme }) => theme.text_primary + 95};
 
 	@media (max-width: 960px) {
@@ -132,71 +131,97 @@ const SubTitle = styled.div`
 
 	@media (max-width: 640px) {
 		font-size: 16px;
-		line-height: 32px;
+	}
+`;
+
+const ButtonRow = styled.div`
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+
+	@media (max-width: 960px) {
+		justify-content: center;
+	}
+
+	@media (max-width: 640px) {
+		width: 100%;
+		flex-direction: column;
+		align-items: center;
 	}
 `;
 
 //resume button styles
-const ResumeButton = styled.a`
-	-webkit-appearance: button;
-	-moz-appearance: button;
-	appearance: button;
+const heroButton = `
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
 	text-decoration: none;
-	width: 95%;
-	max-width: 200px;
+	width: 200px;
+	max-width: 100%;
 	text-align: center;
-	padding: 16px 0;
-	color: ${({ theme }) => theme.resumeBtnTextColor};
 	border-radius: 20px;
 	cursor: pointer;
 	font-size: 20px;
 	font-weight: 600;
-	transition: all 0.2s ease-in-out !important;
+	transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+`;
+
+const ResumeButton = styled.a`
+	${heroButton}
+	padding: 16px 0;
+	color: ${({ theme }) => theme.resumeBtnTextColor};
 	background: ${({ theme }) => theme.gradient1};
 
-	margin-right: 10px;
 	&:hover {
 		transform: scale(1.05);
-		transition: all 0.4s ease-in-out;
-		/* box-shadow: 20px 20px 60px #1f2634; */
-		filter: brightness(1);
+		box-shadow: 0px 8px 24px ${({ theme }) => theme.primary + 40};
+	}
+
+	&:focus-visible {
+		outline: 2px solid ${({ theme }) => theme.primary};
+		outline-offset: 3px;
 	}
 
 	@media (max-width: 640px) {
 		padding: 12px 0;
-		margin-right: 0;
 		font-size: 18px;
 	}
+
+	@media (prefers-reduced-motion: reduce) {
+		transition: none;
+		&:hover {
+			transform: none;
+		}
+	}
 `;
+
 const ContactMeButton = styled.a`
-	-webkit-appearance: button;
-	-moz-appearance: button;
-	appearance: button;
-	text-decoration: none;
-	width: 95%;
-	max-width: 200px;
-	text-align: center;
+	${heroButton}
 	padding: 14px 0;
 	color: ${({ theme }) => theme.contactBtnText};
-	border-radius: 20px;
-	cursor: pointer;
-	font-size: 20px;
-	font-weight: 600;
-	transition: all 0.2s ease-in-out !important;
-	background: transperent;
+	background: transparent;
 	border: 2px solid ${({ theme }) => theme.contactBtnBorder};
 
 	&:hover {
 		transform: scale(1.05);
-		transition: all 0.4s ease-in-out;
-		/* box-shadow:  20px 20px 60px black, */
-		filter: brightness(1);
+		box-shadow: 0px 8px 24px ${({ theme }) => theme.primary + 26};
+	}
+
+	&:focus-visible {
+		outline: 2px solid ${({ theme }) => theme.primary};
+		outline-offset: 3px;
 	}
 
 	@media (max-width: 640px) {
 		padding: 12px 0;
-		margin-top: 10px;
 		font-size: 18px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		transition: none;
+		&:hover {
+			transform: none;
+		}
 	}
 `;
 
@@ -207,11 +232,18 @@ const Image = styled.img`
 	height: 100%;
 	max-width: 400px;
 	max-height: 400px;
+	object-fit: cover;
 	object-position: center;
 	background-repeat: no-repeat;
 	box-shadow: 10px 10px 20px ${({ theme }) => theme.shadow},
 		-10px -10px 20px ${({ theme }) => theme.shadow};
 	animation: profile_animate 8s ease-in-out infinite 0s;
+
+	@media (prefers-reduced-motion: reduce) {
+		animation: none;
+		border-radius: 50%;
+	}
+
 	@media (max-width: 768px) {
 		max-width: 400px;
 		max-height: 400px;
@@ -238,8 +270,11 @@ const Image = styled.img`
 const Hero = () => {
 	const [index, setIndex] = React.useState(0);
 	React.useEffect(() => {
-		const intervalId = setInterval(() => setIndex((index) => index + 1), 2150);
-		return () => clearTimeout(intervalId);
+		const intervalId = setInterval(
+			() => setIndex((current) => (current + 1) % Bio.roles.length),
+			2150
+		);
+		return () => clearInterval(intervalId);
 	}, []);
 	return (
 		<div id="about">
@@ -253,25 +288,31 @@ const Hero = () => {
 							I am a
 							<Span>
 								<TextTransition springConfig={presets.wobbly}>
-									{Bio.roles[index % Bio.roles.length]}
+									{Bio.roles[index]}
 								</TextTransition>
 							</Span>
 						</TextLoop>
 						<SubTitle>{Bio.description}</SubTitle>
-						<ResumeButton
-							data-cursor="-inverse"
-							href={Bio.resume}
-							target="display"
-						>
-							Check Resume
-						</ResumeButton>
-						<ContactMeButton href="#contact">Contact Me</ContactMeButton>
+						<ButtonRow>
+							<ResumeButton
+								data-cursor="-inverse"
+								href={Bio.resume}
+								target="_blank"
+								rel="noopener noreferrer"
+							>
+								Check Resume
+							</ResumeButton>
+							<ContactMeButton href="#contact">Contact Me</ContactMeButton>
+						</ButtonRow>
 					</HeroLeftContainer>
 					<HeroRightContainer>
 						<Image
-							data-cursor-text="Laxman Sharma"
+							data-cursor-text={Bio.name}
 							src={HeroImg}
-							alt="heroImg"
+							alt={Bio.name}
+							width="400"
+							height="400"
+							fetchpriority="high"
 						/>
 					</HeroRightContainer>
 				</HeroInnerContainer>

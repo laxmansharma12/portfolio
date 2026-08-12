@@ -27,6 +27,7 @@ export const lightTheme = {
 	text_primary: "#111111",
 	text_secondary: "#48494a",
 	card: "#FFFFFF",
+	card_light: "#f7f7fa",
 	button: "#5c5b5b",
 	resumeBtnTextColor: "white",
 	contactBtnText: "black",
