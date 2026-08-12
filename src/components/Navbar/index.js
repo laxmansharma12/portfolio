@@ -1,6 +1,5 @@
 import React, { useEffect, useRef } from "react";
 import styled, { useTheme } from "styled-components";
-import { Link as LinkR } from "react-router-dom";
 import { IoDocument } from "react-icons/io5";
 import { FaBars } from "react-icons/fa";
 import { Bio } from "../../data/constants";
@@ -32,7 +31,7 @@ const NavContainer = styled.div`
 `;
 
 //---------------logo styles START--------------
-const NavLogo = styled(LinkR)`
+const NavLogo = styled.div`
 	width: 80%;
 	padding: 0 0 0 10px;
 	display: flex;

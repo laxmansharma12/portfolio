@@ -7,7 +7,6 @@ import Hero from "./components/HeroSection";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import { BrowserRouter } from "react-router-dom";
 import Experience from "./components/Experience";
 import { useEffect, useState } from "react";
 import Projects from "./components/Projects";
@@ -110,7 +109,7 @@ function App() {
 				setthemetoggler={setthemetoggler}
 			/>
 			<ThemeProvider theme={darkMode ? darkTheme : lightTheme}>
-				<BrowserRouter>
+				<>
 					<Navbar />
 					<Body>
 						<Hero />
@@ -131,7 +130,7 @@ function App() {
 							/>
 						)}
 					</Body>
-				</BrowserRouter>
+				</>
 				<Scrollbar />
 			</ThemeProvider>
 		</>
