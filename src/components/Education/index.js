@@ -79,7 +79,10 @@ const index = () => {
 		<Container id="education">
 			<Wrapper>
 				<Title>Education</Title>
-				<Desc>My educational details are as follows.</Desc>
+				<Desc>
+					Where I learned the fundamentals — computer applications, programming
+					and databases, alongside the projects that taught me the rest.
+				</Desc>
 				<TimelineSection>
 					<Timeline>
 						{education.map((education, index) => (

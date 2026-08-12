@@ -80,7 +80,10 @@ const Projects = ({ openModal, setOpenModal }) => {
 		<Container id="projects">
 			<Wrapper>
 				<Title>Projects</Title>
-				<Desc>Here are some of my projects I have worked on.</Desc>
+				<Desc>
+					Things I've built and shipped — full applications with a front end, a
+					back end and someone who can actually use them.
+				</Desc>
 				<CardContainer>
 					{projects.map((project) => (
 						<ProjectCard

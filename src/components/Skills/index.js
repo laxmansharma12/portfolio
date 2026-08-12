@@ -40,7 +40,7 @@ const Desc = styled.div`
 	text-align: center;
 	color: ${({ theme }) => theme.text_secondary};
 
-	@media (max-width: 768) {
+	@media (max-width: 768px) {
 		font-size: 16px;
 	}
 `;
@@ -125,7 +125,8 @@ const Skills = () => {
 			<Wrapper>
 				<Title>Skills</Title>
 				<Desc>
-					Some of my skills that i have been working on for last 3 years
+					The technologies I build with — React and React Native on the front,
+					Node and databases behind them, deployed to the cloud.
 				</Desc>
 				<Skillscontainers>
 					{skills.map((item) => (

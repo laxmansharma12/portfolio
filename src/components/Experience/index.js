@@ -43,7 +43,7 @@ const Desc = styled.div`
 	text-align: center;
 	color: ${({ theme }) => theme.text_secondary};
 
-	@media (max-width: 768) {
+	@media (max-width: 768px) {
 		font-size: 16px;
 	}
 `;
@@ -53,7 +53,10 @@ const Experience = () => {
 		<Container id="experience">
 			<Wrapper>
 				<Title>Work Experience</Title>
-				<Desc>Here are some of my professional experiences</Desc>
+				<Desc>
+					The teams and clients I've shipped production software for — from
+					full-stack web and mobile apps to AI agents and RAG systems.
+				</Desc>
 				<Timeline>
 					{experiences.map((experience, index) => (
 						<TimelineContent sx={{ py: "12px", px: 2 }}>
