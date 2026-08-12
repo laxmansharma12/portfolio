@@ -70,7 +70,7 @@ const TimelineSection = styled.div`
 	justify-content: center;
 	gap: 12px;
 	@media (max-width: 660px) {
-		align-items: end;
+		align-items: center;
 	}
 `;
 
@@ -86,7 +86,12 @@ const index = () => {
 				<TimelineSection>
 					<Timeline>
 						{education.map((education, index) => (
-							<TimelineItem>
+							// MUI's TimelineItem reserves half the row for opposite
+							// content; without it that space collapses the card.
+							<TimelineItem
+								key={education.id ?? index}
+								sx={{ "&::before": { display: "none" } }}
+							>
 								<TimelineContent sx={{ py: "12px", px: 2 }}>
 									<EducationCard education={education} />
 								</TimelineContent>

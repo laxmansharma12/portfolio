@@ -12,9 +12,9 @@ export const darkTheme = {
 	black: "#000000",
 	resumeBtnTextColor: "White",
 	gradient1:
-		"hsla(271, 100%, 50%, 1)linear-gradient(225deg, hsla(271, 100%, 50%, 1) 0%, hsla(294, 100%, 50%, 1) 100%)",
-	contactBtnBorder: "rgb(200,0, 271)",
-	contactBtnText: "rgb(200,0, 271)",
+		"linear-gradient(225deg, hsla(271, 100%, 50%, 1) 0%, hsla(294, 100%, 50%, 1) 100%)",
+	contactBtnBorder: "rgb(200, 0, 255)",
+	contactBtnText: "rgb(200, 0, 255)",
 	shadow: "#6f6e6e",
 };
 
