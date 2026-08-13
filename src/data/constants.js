@@ -190,12 +190,19 @@ export const experiences = [
 	{
 		id: 0,
 		img: "https://raw.githubusercontent.com/laxmansharma12/assets/main/portfolio/Logo.svg",
-		role: "FullStack Developer & React Native Developer",
+		role: "FullStack Developer",
 		// company: "Flipr Inovations Pvt. Ltd.",
 		link: "https://baaz.pro/",
 		date: "Jun 10, 2023 - Present",
-		desc: "Building scalable web and mobile applications end to end — React and React Native on the front, Node and Python services behind them, running on AWS, Google Cloud and Firebase. Alongside product work, I build AI agents and RAG (retrieval-augmented generation) systems that put real company knowledge to work inside those products.",
+		desc: [
+			"Application Design and Development: Design, develop, test and maintain enterprise applications, including reactive web applications, reusable components and modules built to enterprise standards on the OutSystems 11 (O11) platform.",
+			"Build scalable web and mobile applications end to end with React and React Native on the front end, backed by Node, Express and Python services.",
+			"Design and ship AI agents and RAG (retrieval-augmented generation) systems that surface real company knowledge inside customer-facing products.",
+			"Integration and Data Management: Build and maintain integrations with internal and external systems over REST APIs, and design entities, data models and queries across PostgreSQL, SQL and MongoDB.",
+			"Deploy and operate production workloads on AWS, Google Cloud and Firebase, applying secure coding, error handling, logging and monitoring practices alongside source control and release support.",
+		],
 		skills: [
+			"OutSystems",
 			"React",
 			"React Native",
 			"Node",

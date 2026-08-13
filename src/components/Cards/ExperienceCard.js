@@ -187,6 +187,50 @@ const Description = styled.div`
 	}
 `;
 
+const BulletList = styled.ul`
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 9px;
+
+	@media (max-width: 768px) {
+		gap: 8px;
+	}
+`;
+
+const Bullet = styled.li`
+	position: relative;
+	padding-left: 18px;
+
+	&::before {
+		content: "";
+		position: absolute;
+		left: 2px;
+		top: 0.62em;
+		width: 5px;
+		height: 5px;
+		border-radius: 50%;
+		background-color: ${({ theme }) => theme.primary};
+	}
+
+	@media (max-width: 768px) {
+		padding-left: 15px;
+
+		&::before {
+			left: 1px;
+			width: 4px;
+			height: 4px;
+		}
+	}
+`;
+
+const BulletLead = styled.b`
+	font-weight: 600;
+	color: ${({ theme }) => theme.text_primary};
+`;
+
 const Skills = styled.div`
 	width: 100%;
 	display: flex;
@@ -259,6 +303,16 @@ const Dot = styled.span`
 	background-color: ${({ theme }) => theme.primary};
 `;
 
+// some bullets open with a short "Category:" lead — pull it out so it can be
+// emphasised. A colon further in is ordinary punctuation, so leave it alone.
+const splitLead = (point) => {
+	const idx = point.indexOf(":");
+	if (idx > 0 && idx <= 45 && !point.slice(0, idx).includes(".")) {
+		return { lead: point.slice(0, idx + 1), rest: point.slice(idx + 1).trim() };
+	}
+	return { lead: null, rest: point };
+};
+
 const ExperienceCard = ({ experience }) => {
 	const linkProps = experience.link
 		? {
@@ -281,10 +335,23 @@ const ExperienceCard = ({ experience }) => {
 				{experience.link && <VisitHint aria-hidden="true">↗</VisitHint>}
 			</Top>
 			<Description>
-				{experience.desc}
+				{Array.isArray(experience.desc) ? (
+					<BulletList>
+						{experience.desc.map((point) => {
+							const { lead, rest } = splitLead(point);
+							return (
+								<Bullet key={point}>
+									{lead && <BulletLead>{lead} </BulletLead>}
+									{rest}
+								</Bullet>
+							);
+						})}
+					</BulletList>
+				) : (
+					experience.desc
+				)}
 				{experience?.skills && (
 					<>
-						<br />
 						<Skills>
 							<SkillsLabel>Skills</SkillsLabel>
 							<ItemWrapper>
