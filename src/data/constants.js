@@ -277,6 +277,18 @@ export const education = [
 
 export const projects = [
 	{
+		id: 6,
+		title: "Anup Interiors",
+		date: "Dec 2026",
+		description:
+			"Bespoke residential interiors platform built for Anup Interiors (Design · Build · Furnish), showcasing modular kitchens, wardrobes, bedrooms, living rooms, dining rooms, and bathrooms across Bengaluru, Mysuru, Hyderabad, Chennai, and Pune. Includes a categorized portfolio gallery, studio locations, client stories and reviews, FAQs, consultation booking, and an admin panel with ImageKit media delivery.",
+		image: "https://anup-interiors.vercel.app/living-room/b1.jpg",
+		tags: ["Next.js", "React", "Tailwind CSS", "ImageKit"],
+		category: "Web Application",
+		github: "",
+		webapp: "https://anup-interiors.vercel.app/",
+	},
+	{
 		id: 0,
 		title: "Flavorfolio",
 		date: "Dec 2023 - Jan 2024",
@@ -308,19 +320,6 @@ export const projects = [
 		category: "Web Application",
 		github: "https://github.com/laxmansharma12/MusicApp-frontend",
 		webapp: "https://mymusicplayerapp.vercel.app/",
-	},
-	{
-		id: 2,
-		title: "Butterfly Interiors",
-		date: "May 2023 - Aug 2023",
-		description:
-			"Butterfly Interior: In this project there are varieties of interior designs for Bedroom, Kitchen, Bathroom, Dining room and Living room.  Where dreams take flight within your home! Discover captivating interior designs, from chic minimalism to luxurious comfort. Efficient platform ensures quick, hassle-free transformations. Say goodbye to long renovations, welcome your dream interior in no time. Your home, your style, with Butterfly Interior ",
-		image:
-			"https://github.com/laxmansharma12/assets/blob/main/portfolio/home-page.jpg?raw=true",
-		tags: ["Mongo DB", "Express Js", "React", "Node Js", "Emailjs"],
-		category: "Web Application",
-		github: "https://github.com/laxmansharma12/Butterfly-interiors-project",
-		webapp: "https://tame-pink-fawn-tam.cyclic.app/",
 	},
 	{
 		id: 3,
